@@ -1,0 +1,102 @@
+[
+    {
+        "category": "A - FURNITURE",
+        "name": "ALMIRAH",
+        "subCategory": "STEEL ALMIRAH",
+        "working": 42,
+        "defective": 5,
+        "scrap": 3,
+        "movedOut": 6,
+        "receivedIn": 4
+    },
+    {
+        "category": "A - FURNITURE",
+        "name": "LOCKER",
+        "subCategory": "STAFF LOCKER",
+        "working": 68,
+        "defective": 7,
+        "scrap": 2,
+        "movedOut": 10,
+        "receivedIn": 12
+    },
+    {
+        "category": "A - FURNITURE",
+        "name": "CHAIR",
+        "subCategory": "EXECUTIVE CHAIR",
+        "working": 120,
+        "defective": 14,
+        "scrap": 6,
+        "movedOut": 18,
+        "receivedIn": 20
+    },
+    {
+        "category": "A - FURNITURE",
+        "name": "CHAIR",
+        "subCategory": "VISITOR CHAIR",
+        "working": 210,
+        "defective": 22,
+        "scrap": 15,
+        "movedOut": 30,
+        "receivedIn": 25
+    },
+    {
+        "category": "A - FURNITURE",
+        "name": "TABLE",
+        "subCategory": "WORKSTATION TABLE",
+        "working": 95,
+        "defective": 8,
+        "scrap": 4,
+        "movedOut": 12,
+        "receivedIn": 10
+    },
+    {
+        "category": "B - FURNITURE",
+        "name": "TABLE",
+        "subCategory": "CONFERENCE TABLE",
+        "working": 18,
+        "defective": 2,
+        "scrap": 1,
+        "movedOut": 3,
+        "receivedIn": 2
+    },
+    {
+        "category": "B - FURNITURE",
+        "name": "SOFA",
+        "subCategory": "RECEPTION SOFA",
+        "working": 12,
+        "defective": 1,
+        "scrap": 0,
+        "movedOut": 2,
+        "receivedIn": 1
+    },
+    {
+        "category": "C - ELECTRONICS",
+        "name": "DESKTOP",
+        "subCategory": "OFFICE DESKTOP",
+        "working": 160,
+        "defective": 18,
+        "scrap": 25,
+        "movedOut": 40,
+        "receivedIn": 30
+    },
+    {
+        "category": "C - ELECTRONICS",
+        "name": "LAPTOP",
+        "subCategory": "OFFICE LAPTOP",
+        "working": 140,
+        "defective": 12,
+        "scrap": 20,
+        "movedOut": 35,
+        "receivedIn": 28
+    },
+    {
+        "category": "C - ELECTRONICS",
+        "name": "PRINTER",
+        "subCategory": "LASER PRINTER",
+        "working": 22,
+        "defective": 4,
+        "scrap": 3,
+        "movedOut": 5,
+        "receivedIn": 4
+    }
+]
